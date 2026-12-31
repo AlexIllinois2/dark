@@ -1,0 +1,40 @@
+Categories:
+  - System
+License: GPL-3.0-or-later
+AuthorName: AlexIllinois2
+SourceCode: https://github.com/AlexIllinois2/dark
+IssueTracker: https://github.com/AlexIllinois2/dark/issues
+Summary: Pure black fullscreen that turns off every screen pixel
+Description: |
+  A minimal app that does one thing: shows pure black (#000000) so your screen emits as little light as possible.
+
+  On OLED displays the black pixels are completely off; on LCD displays the backlight is locked to its minimum. The screen is immersive fullscreen with status and navigation bars hidden, window brightness is locked to 0, and the screen stays awake instead of dimming or locking. Even the Android 12+ splash screen is transparent, so there is no flash of light on launch.
+
+  Useful for OLED pixel / burn-in checks, dark-room viewing, or simply getting a completely black screen without root.
+
+  No ads, no tracking, no network access, no special permissions.
+
+  Exit with the system back or home gesture (swipe inward from the edge to reveal the navigation bar first if it is hidden).
+Builds:
+  - versionName: '1.0'
+    versionCode: 1
+    commit: 9d826556e60dfdc9ea1ef5e31456a6154eda659c
+    sudo:
+      - sdkmanager "platforms;android-35" "build-tools;35.0.0"
+    prebuild:
+      - sed -i '/signingConfig/d' app/build.gradle
+    scanignore:
+      - gradle/wrapper/gradle-wrapper.jar
+    gradle:
+      - yes
+    output: app/build/outputs/apk/release/app-release-unsigned.apk
+AutoUpdateMode: None
+UpdateCheckMode: None
+CurrentVersion: '1.0'
+CurrentVersionCode: 1
+MaintainerNotes: |
+  Metadata in this repository follows the F-Droid fastlane structure
+  (fastlane/metadata/android/<locale>/) plus this .fdroid.yml build recipe.
+  Release builds are signed with the debug key for direct installation;
+  prebuild removes signingConfig so F-Droid can sign the APK itself.
+  Update commit / versionName / versionCode when cutting a new release.

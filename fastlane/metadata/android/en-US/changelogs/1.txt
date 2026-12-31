@@ -1,0 +1,1 @@
+Initial release: pure black fullscreen, brightness locked to 0, keep screen on, black splash screen.

@@ -1,0 +1,9 @@
+A minimal app that does one thing: shows pure black (#000000) so your screen emits as little light as possible.
+
+On OLED displays the black pixels are completely off; on LCD displays the backlight is locked to its minimum. The screen is immersive fullscreen with status and navigation bars hidden, window brightness is locked to 0, and the screen stays awake instead of dimming or locking. Even the Android 12+ splash screen is transparent, so there is no flash of light on launch.
+
+Useful for OLED pixel / burn-in checks, dark-room viewing, or simply getting a completely black screen without root.
+
+No ads, no tracking, no network access, no special permissions.
+
+Exit with the system back or home gesture (swipe inward from the edge to reveal the navigation bar first if it is hidden).

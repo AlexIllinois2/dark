@@ -1,0 +1,1 @@
+Pure black fullscreen that turns off every screen pixel
