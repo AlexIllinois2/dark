@@ -18,7 +18,7 @@ Description: |
 Builds:
   - versionName: '1.0'
     versionCode: 1
-    commit: 9d826556e60dfdc9ea1ef5e31456a6154eda659c
+    commit: 75417bb
     sudo:
       - sdkmanager "platforms;android-35" "build-tools;35.0.0"
     prebuild:
